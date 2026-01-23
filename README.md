@@ -59,8 +59,3 @@ Building foundational knowledge in:
 - More advanced Nmap techniques
 ```
 
-**Step 23:** Scroll down to **"Commit changes"**
-
-**Step 24:** In the text box, type:
-```
-Updated README with Day 1 progress and lab link
