@@ -143,9 +143,7 @@ This server allows remote SSH connections and hosts a website. If I were a pente
 
 ## Screenshots
 
-[<img width="1912" height="606" alt="Screenshot 2026-01-22 173924" src="https://github.com/user-attachments/assets/0327ba63-9aa3-4251-885a-31b6b0dd54ca" /> <img width="975" height="725" alt="Screenshot 2026-01-22 164539" src="https://github.com/user-attachments/assets/8a803786-e726-4b7c-b90c-b295d32de94b" />
-
-]
+<img width="1912" height="606" alt="Screenshot 2026-01-22 173924" src="https://github.com/user-attachments/assets/0327ba63-9aa3-4251-885a-31b6b0dd54ca" /> <img width="975" height="725" alt="Screenshot 2026-01-22 164539" src="https://github.com/user-attachments/assets/8a803786-e726-4b7c-b90c-b295d32de94b" />
 
 ---
 
