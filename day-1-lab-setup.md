@@ -99,8 +99,11 @@ This server allows remote SSH connections and hosts a website. If I were a pente
 - At first, typing commands instead of clicking felt weird
 - Solution: Practiced each command multiple times until it felt natural
 
-**Challenge 2: VirtualBox installation**
-- [Add anything that was confusing or difficult for you]
+**Challenge 2: VirtualBox installation - Importing the Kali VM**
+- Downloaded Kali but didn't know how to "add" it to VirtualBox
+- At first tried "New" instead of "Import"
+- Solution: Needed to extract the .7z file first, THEN use "Import" option
+- Learned: Pre-built VMs use .vbox files and need importing, not creating from scratch
 
 **Challenge 3: Remembering commands**
 - Solution: Created a cheat sheet, will review daily
