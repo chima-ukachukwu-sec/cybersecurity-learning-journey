@@ -9,7 +9,7 @@ I'm learning cybersecurity from scratch with the goal of landing my first securi
 - Learning Linux and networking basics
 
 ## Progress
-Started: January 23, 2025
+Started: January 1, 2023
 
 **Total Days:** 1  
 **Current Streak:** 🔥 1 day  
