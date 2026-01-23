@@ -1,6 +1,6 @@
 # Day 1: Lab Setup & First Commands
 
-**Date:** January 23, 2023
+**Date:** January 1, 2023
 **Time Spent:** ~4 hours  
 **Difficulty:** Beginner
 
