@@ -57,5 +57,4 @@ Building foundational knowledge in:
 - TryHackMe Linux Fundamentals
 - Deep dive into networking concepts
 - More advanced Nmap techniques
-```
 
