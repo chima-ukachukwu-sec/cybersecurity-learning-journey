@@ -9,7 +9,7 @@ I'm learning cybersecurity from scratch with the goal of landing my first securi
 - Learning Linux and networking basics
 
 ## Progress
-Started: [1/22/2026]
+Started: [1/1/2023]
 
 ---
 
